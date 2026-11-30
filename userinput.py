@@ -84,10 +84,10 @@
 # else:
 #     print("Odd")
 
-# Password = input("Enter Password : ")
+Password = input("Enter Password : ")
 
-# if Password == ("User123"):
-#     print("Login Successful")
-# else:
-#     print("Login Failed")
+if Password == ("User123"):
+    print("Login Successful")
+else:
+    print("Login Failed")
 

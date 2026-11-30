@@ -14,7 +14,7 @@
 # print(Test)
 
 # Car1 = ["Honda", "Toyota", "Mazda", "Civic", "Crown", "Lambogini", "Tesla"]
-# print(Car1[-4:-1])
+# print(Car1[0:4])
 
 # Change List Items
 
@@ -23,14 +23,14 @@
 # print(fruits)
 
 # Car = ["Honda", "Toyota", "Mazda", "Civic", "Crown"]
-# Car[1:3] = "Pajaro", "Lampo"
+# Car[1:4] = "Pajaro", "Lampo"
 # print(Car)
 
-# List1 = ["House", "Car", "Motorbicycle"]
-# List1[1:3] = ["Phone"]
+# List1 = ["House", "Car", "Motorbicycle","Road","Cat","Dog"]
+# List1[1:5] = ["Phone"]
 # print(List1)
 
-# Add List Items
+# # Add List Items
 
 # name = ["John Doe", "Jame Smith", "John Smith"]
 # name.insert(2, "NawSeng")
@@ -51,7 +51,7 @@
 # print(list)
 
 
-# Remove List Item
+# # Remove List Item
 
 # list = ["apple", "banana", "cherry"]
 # list.remove("cherry")
@@ -70,7 +70,7 @@
 # print(list)
 
 # list = ["Honda", "Toyota", "Mazda"]
-# del list[1]
+# del list[0]
 # print(list)
 
 # list = ["John Doe", "Jame Doe", "Jame Smith"]
