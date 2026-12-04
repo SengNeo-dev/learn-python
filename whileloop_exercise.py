@@ -59,7 +59,7 @@ while True:
         print("Insufficient Balance!")
 
     else:
-        balance <= amount
+        balance -= amount
         print(f"Current Balance: {balance}")
 
 print("Thank you for using our services!")
